@@ -39,3 +39,8 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), and the [
 ## License
 
 [MIT](LICENSE). The existing license and copyright notice are retained.
+
+
+## Risk-based delivery
+
+The four skills include risk-scaled analysis, minimal change scope and plan conformance, seven review dimensions, six test coverage dimensions, and self-contained QA plans. Formal plan and report formats are loaded only when needed. Change risk and defect severity remain distinct; confirmation gates follow explicit project or user requirements. See the [integration notes](docs/rule-integration.md) for the adopted methods and boundaries.

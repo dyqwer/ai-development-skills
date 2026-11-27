@@ -19,3 +19,12 @@ Changes are recorded here before maintainers assign a release version. No releas
 
 - Package structure and content checks are separate from runtime client acceptance.
 - No client or cross-platform compatibility certification is claimed.
+
+
+### Changed — reusable rule integration
+
+- Added risk-scaled delivery guidance and a formal planning format.
+- Added plan conformance and risk-based review dimensions with an optional formal report format.
+- Added impact-driven coverage and a self-contained QA test plan format.
+- Expanded recovery and release handoff planning without adding release execution.
+- Kept private project specifics out of the public package and separated change risk from defect severity.

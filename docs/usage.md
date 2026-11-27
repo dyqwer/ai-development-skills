@@ -18,3 +18,9 @@
 以上是供维护者执行的验收步骤，不表示本次已完成模型行为测试。执行时记录客户端版本、输入、输出、实际运行证据及局限，不上传敏感数据。
 
 Use one relevant skill at a time. Provide scope and constraints, and distinguish planned, generated, executed and verified work. The checks above are maintainer acceptance procedures, not a claim of completed runtime evaluation.
+
+
+## 从历史规则吸收的交付方式
+
+现在可按变更风险调整需求与规划深度，按计划核对审查范围，并在 QA 交接时生成自包含的四部分测试方案。正式计划、审查报告和测试方案模板均按需加载，详见 [规则整合说明](rule-integration.md)。
+项目可以自行约定先确认计划、报告保存位置或负责人复核。没有这些约定时，技能不强加全局门禁；已有授权持续有效，源规则不会自动成为全局指令。
