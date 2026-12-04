@@ -28,3 +28,7 @@
 ## English summary
 
 Keep each skill complete and independently installable. Validate YAML, names, links and realistic behavior; report checks that were not run. Preserve existing work and license terms. Keep bilingual README scope consistent, update Unreleased, and use the PR template. Never include private material, mock implementations or unverified compatibility claims. No build is required for this documentation package.
+
+## 可重复的本地检查
+
+提交前按 [校验说明](docs/validation.md) 运行仓库内校验器及其回归测试。改变技能行为时，执行相关 [隔离场景](evaluations/scenarios.md)，按 [判据](evaluations/rubric.md) 记录实际结果。不要用固定标题匹配代替行为验证，也不要把格式通过写成客户端调用通过。私有词清单必须留在仓库外。

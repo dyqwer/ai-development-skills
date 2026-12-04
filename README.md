@@ -44,3 +44,9 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), and the [
 ## Risk-based delivery
 
 The four skills include risk-scaled analysis, minimal change scope and plan conformance, seven review dimensions, six test coverage dimensions, and self-contained QA plans. Formal plan and report formats are loaded only when needed. Change risk and defect severity remain distinct; confirmation gates follow explicit project or user requirements. See the [integration notes](docs/rule-integration.md) for the adopted methods and boundaries.
+
+## Maintainer validation
+
+Run `python scripts/validate.py` and `python -m unittest discover -s tests -p "test_*.py" -v` after installing `requirements-dev.txt` if needed. See [validation scope and limitations](docs/validation.md) and [isolated behavior scenarios](evaluations/scenarios.md). The GitHub workflow runs static checks and validator regression tests; it does not certify agent behavior or client compatibility.
+
+[Isolated evaluation record (2026-12-04)](evaluations/results-2026-12-04.md)

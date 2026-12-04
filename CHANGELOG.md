@@ -28,3 +28,10 @@ Changes are recorded here before maintainers assign a release version. No releas
 - Added impact-driven coverage and a self-contained QA test plan format.
 - Expanded recovery and release handoff planning without adding release execution.
 - Kept private project specifics out of the public package and separated change risk from defect severity.
+
+### Changed — 2026-12-04 quality improvements
+
+- Reorganized all four skill entrypoints into triggers, workflow, gates and output, preserving metadata and conditional references.
+- Added a repository-owned read-only validator and regression tests for broken packages, links, metadata and redacted disclosure checks.
+- Added a GitHub workflow using the same checks, without publishing or write permissions.
+- Added repeatable isolated behavior scenarios with a real local function, a separate rubric and explicit evidence limits.

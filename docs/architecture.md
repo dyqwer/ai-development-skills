@@ -9,3 +9,7 @@
 后续新增技能应通过相同格式、链接、证据和行为检查。需求分析、规划、审查、测试通过产物编号衔接，不通过隐式依赖绑定。
 
 The source of truth is `skills/`. Installation copies complete independent packages into a client's discovery directory. Client integration is documented separately and must be tested before compatibility is claimed.
+
+## 维护与评估文件
+
+`scripts/validate.py` 是只读静态校验入口，`tests/` 检验校验器对真实损坏包的处理，`requirements-dev.txt` 仅供维护工具使用。`evaluations/` 保存可重复的技能行为任务、真实示例函数及单独判据；评估执行产物放仓库外。自动检查配置位于 `.github/workflows/`，不参与技能安装。
